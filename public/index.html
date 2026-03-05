@@ -1,0 +1,41 @@
+﻿<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class'
+      };
+    </script>
+  </head>
+  <body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+    <main class="mx-auto flex min-h-screen w-full max-w-4xl items-center justify-center px-6">
+      <section class="w-full rounded-2xl border border-slate-800 bg-slate-900/80 p-6 shadow-2xl shadow-black/40 sm:p-8">
+        <h1 class="mb-4 text-center text-3xl font-semibold tracking-tight sm:text-4xl">Proxy Home</h1>
+        <p class="mb-6 text-center text-sm text-slate-400 sm:text-base">
+          Enter a URL to proxy it, or type a search term to use DuckDuckGo.
+        </p>
+
+        <form action="/go" method="GET" class="mx-auto flex w-full max-w-2xl items-center gap-3">
+          <input
+            type="text"
+            name="q"
+            placeholder="Search or enter URL"
+            class="w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-3 text-slate-100 placeholder:text-slate-500 focus:border-sky-400 focus:outline-none"
+            autocomplete="off"
+            required
+          />
+          <button
+            type="submit"
+            class="rounded-xl bg-sky-500 px-5 py-3 font-medium text-slate-950 transition hover:bg-sky-400"
+          >
+            Go
+          </button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

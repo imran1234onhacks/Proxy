@@ -1,0 +1,13 @@
+﻿{
+  "name": "proxy",
+  "version": "1.0.0",
+  "description": "High-performance web proxy with Express and http-proxy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "http-proxy": "^1.18.1"
+  }
+}
